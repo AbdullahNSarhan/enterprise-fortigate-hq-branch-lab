@@ -1,0 +1,12 @@
+[Unit]
+Description=Ensure docker0 has 10.177.0.1/16 for PNETLab WebTerm VNC
+After=docker.service network-online.target
+Wants=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'sleep 3; ip addr show docker0 | grep -q 10.177.0.1 || ip addr add 10.177.0.1/16 dev docker0'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

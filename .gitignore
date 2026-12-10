@@ -1,0 +1,25 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary / Lab runtime / Disk images (never commit VM disks)
+*.qcow2
+*.vmdk
+*.iso
+*.img
+*.ova
+*.log
+*.ppm
+*.bak
+*.pre_*.bak
+
+# Local secrets / environment files
+.env
+*.secret
+credentials.txt
+passwords.txt
