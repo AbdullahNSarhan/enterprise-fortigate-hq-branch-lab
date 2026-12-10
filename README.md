@@ -15,6 +15,16 @@ A production-style, end-to-end **Enterprise Network Security Architecture** buil
 
 ## Architecture Overview
 
+### PNETLab Physical Topology
+
+The following screenshot shows the lab topology as built in PNETLab, including the HQ FortiGate HA pair, the Branch FortiGate, both ISP paths, Cisco switching, and the connected test endpoints.
+
+![Enterprise FortiGate HQ and Branch PNETLab topology](assets/enterprise-fortigate-hq-branch-topology.png)
+
+*Figure 1 — PNETLab topology screenshot for the Enterprise FortiGate HQ + Branch lab.*
+
+### Logical Architecture Overview
+
 ```mermaid
 flowchart TB
     Internet["Internet / VMnet8 Gateway<br/>192.168.204.2"]
