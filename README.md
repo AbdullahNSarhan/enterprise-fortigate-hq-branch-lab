@@ -162,6 +162,7 @@ enterprise-fortigate-hq-branch-lab/
 - **[03 — Security Profiles & Firewall Policies](docs/03-Security-Profiles-and-Policies.md)**: Role-based segmentation, flow-based UTM, Web Filter URL lists, and external VIP publishing.
 - **[04 — Active Directory & Dual-Site LDAP Integration](docs/04-Active-Directory-LDAP-Integration.md)**: Windows Server 2016 AD DS/DNS/IIS, Windows 10 LTSC join, and HQ + Branch FortiGate LDAP over VPN.
 - **[05 — Verification & Real-World Troubleshooting](docs/05-Verification-and-Troubleshooting.md)**: Live verification commands and engineering root-cause analyses.
+- **[06 — Lab Images & PNETLab Setup Guide](docs/06-Lab-Images-and-Setup-Guide.md)**: Official image sources, PNETLab directory paths, Docker WebTerm setup, and unattended Windows 10 LTSC QEMU build scripts (`scripts/windows-unattend/`).
 
 ---
 
