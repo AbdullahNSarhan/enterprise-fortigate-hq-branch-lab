@@ -183,3 +183,26 @@ enterprise-fortigate-hq-branch-lab/
 
 **Abdullah Nasser Sarhan Hassan**  
 GitHub: [@AbdullahNSarhan](https://github.com/AbdullahNSarhan)
+
+## My Contributions
+
+### 1. SD-WAN Configuration
+- Worked on the Software-Defined WAN (SD-WAN) configuration.
+- Contributed to configuring WAN connectivity and traffic management.
+- Worked on understanding and testing WAN path selection and failover scenarios.
+
+### 2. LDAP Integration
+- Worked on LDAP Server integration with the FortiGate environment.
+- Contributed to configuring centralized authentication.
+- Worked on understanding user authentication between FortiGate and the LDAP Server.
+
+### 3. Testing and Verification
+- Participated in testing network connectivity and authentication.
+- Verified the relevant configurations and documented the results.
+
+
+
+## Author
+
+**Yousef Mohamed Mehrez**  
+GitHub: @yousef mehrez(yousefmohamedmehrez@gmail.com)
