@@ -11,6 +11,18 @@ A production-style, end-to-end **Enterprise Network Security Architecture** buil
 
 > **Security Note:** All passwords, pre-shared keys (PSKs), and bind secrets have been intentionally redacted (`<REDACTED_...>`) from all configuration files and documentation in this repository.
 
+## Project Team
+
+This lab is a collaborative project. The following GitHub accounts are part of the project team and have been identified as repository collaborators:
+
+- [@AbdullahNSarhan](https://github.com/AbdullahNSarhan) — Repository Owner
+- [@Amin573](https://github.com/Amin573) — Project Collaborator
+- [@mostafa0badawy](https://github.com/mostafa0badawy) — Project Collaborator
+- [@yousefmohamedmehrez-afk](https://github.com/yousefmohamedmehrez-afk) — Project Collaborator
+
+> **Contributor graph note:** GitHub's Contributors graph is generated from commits attributed to each GitHub account. Listing a team member here identifies their project role; it does not manufacture or reassign commit history.
+
+
 ---
 ---
 ---
